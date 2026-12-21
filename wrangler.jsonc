@@ -1,0 +1,12 @@
+// SpineYOYO Viewer — Cloudflare Workers statik varlık yayını (yalnız dosya sunar, sunucu kodu yok).
+// Önce: node scripts/hazirla.mjs && node scripts/yayin-hazirla.mjs · sonra: npx wrangler@4 deploy
+{
+  "name": "spineyoyo-viewer",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./app/yayin",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [{ "pattern": "viewer.spineyoyo.com", "custom_domain": true }],
+  "workers_dev": false
+}

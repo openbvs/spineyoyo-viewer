@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SpineYOYO Viewer",
+  "version": "0.1.0",
+  "identifier": "com.bvsdoctors.spineyoyo.viewer",
+  "build": { "frontendDist": "../../app/yayin" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{ "label": "main", "title": "SpineYOYO Viewer", "width": 1400, "height": 900, "minWidth": 900, "minHeight": 600 }],
+    "security": {
+      "csp": null,
+      "headers": {
+        "Cross-Origin-Opener-Policy": "same-origin",
+        "Cross-Origin-Embedder-Policy": "require-corp"
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg", "nsis", "msi"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "category": "Medical",
+    "copyright": "© 2026 BVS Doctors LTD · MIT",
+    "shortDescription": "DICOM görüntüleyici · eğitim, araştırma ve ölçüm içindir; tanı için değildir."
+  }
+}

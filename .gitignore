@@ -1,0 +1,16 @@
+node_modules/
+app/dist/
+demo-veri/
+.DS_Store
+*.log
+.venv/
+ARŞİV/
+app/web/
+app/yayin/
+site/node_modules/
+site/.next/
+site/out/
+site/public/
+site/next-env.d.ts
+tauri/src-tauri/target/
+tauri/src-tauri/gen/

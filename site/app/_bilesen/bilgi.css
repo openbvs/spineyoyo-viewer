@@ -1,0 +1,20 @@
+.bilgi{min-height:100vh;display:flex;flex-direction:column;background:#0E1216;color:#E6EAEE;font:400 16px/1.6 Inter,system-ui,-apple-system,sans-serif}
+.bilgi a{color:#7FD4C8}.bilgi a:hover{color:#A8E6DC}
+.bilgi-ust{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding:14px 24px;border-bottom:1px solid #222A31}
+.bilgi-logo{display:inline-flex;min-height:44px;align-items:center}
+.bilgi-ust nav{display:flex;flex-wrap:wrap;gap:4px 18px;flex:1}
+.bilgi-ust nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+.bilgi-dil{display:inline-flex;gap:4px}
+.bilgi-dil button{min-width:44px;min-height:36px;border:1px solid #2C353D;border-radius:6px;background:transparent;color:#C9D3DA;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+.bilgi-dil button[aria-pressed="true"]{background:#1B6F66;border-color:#1B6F66;color:#fff}
+.bilgi-govde{flex:1;width:100%;max-width:760px;margin:0 auto;padding:32px 24px 48px;box-sizing:border-box}
+.bilgi-govde h1{font-size:32px;line-height:1.2;margin:0 0 24px;color:#fff}
+.bilgi-govde h2{font-size:20px;margin:28px 0 8px;color:#7FD4C8}
+.bilgi-govde p{margin:0 0 12px;color:#C9D3DA}
+.bilgi-dugme{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;padding:0 18px;border-radius:6px;background:#1B6F66;color:#fff!important;text-decoration:none;font-weight:600}
+.bilgi-alt{padding:10px 24px;border-top:1px solid #222A31;font-size:13px;color:#9AA7B0}
+.bilgi-aile{display:flex;justify-content:center;gap:28px;background:#050508;border-bottom:1px solid #1A1F24;font-weight:600;font-size:14px}
+.bilgi-aile a,.bilgi-aile span{display:inline-flex;align-items:center;min-height:46px;border-bottom:2px solid transparent;text-decoration:none;color:#C9D3DA}
+.bilgi .bilgi-aile a{color:#C9D3DA}.bilgi .bilgi-aile a:hover{color:#00d4aa}
+.bilgi-yakinda{color:#7D8A93!important}.bilgi-aile small{margin-left:6px;font-size:11px;font-weight:500;color:#9AA7B0}
+@media (max-width:600px){.bilgi-ust{justify-content:space-between}.bilgi-ust nav{order:3;flex:1 1 100%}}

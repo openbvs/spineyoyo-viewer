@@ -1,0 +1,14 @@
+import {baslat} from './ac.mjs'; import {ciftTikla} from './ac.mjs';
+const {browser,page}=await baslat(); await ciftTikla(page,'BT sentetik - ilk');
+await page.locator('[data-cy="MeasurementTools-split-button-secondary"]').click(); await page.waitForTimeout(500);
+await page.screenshot({path:'../ekran/04-olcum-menu.png'});
+console.log('olcum:',await page.$$eval('[data-cy$="-btn"],[role=menuitem],[role=option]',e=>e.map(x=>x.getAttribute('data-cy')||x.innerText).join(' | ')));
+await page.keyboard.press('Escape');
+await page.locator('[data-cy="MoreTools-split-button-secondary"]').click(); await page.waitForTimeout(500);
+await page.screenshot({path:'../ekran/05-daha-fazla.png'});
+console.log('more:',await page.$$eval('[data-cy$="-btn"],[role=menuitem]',e=>e.map(x=>x.getAttribute('data-cy')||x.innerText).join(' | ')));
+await page.keyboard.press('Escape');
+await page.locator('[data-cy="Layout"],[data-cy="layout-button"]').first().click(); await page.waitForTimeout(500);
+await page.screenshot({path:'../ekran/06-layout.png'});
+console.log('layout:',await page.$$eval('[data-cy*=ayout],[data-cy*=MPR],[data-cy*=mpr]',e=>e.map(x=>x.getAttribute('data-cy')+':'+(x.innerText||'').slice(0,20)).join(' | ')));
+await browser.close();
